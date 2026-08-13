@@ -1,0 +1,48 @@
+{
+  "Name": "Xenportal",
+  "Version": "1.0.0",
+  "Factory Info": {
+    "Vendor": "Earthquake Machines",
+    "URL": "www.EarthquakeMachines.com",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB4F7A6361586E7074",
+      "Category": "Audio Module Class",
+      "Name": "Xenportal",
+      "Vendor": "Earthquake Machines",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Modulation",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD4F7A6361586E7074",
+      "Category": "Component Controller Class",
+      "Name": "Xenportal",
+      "Vendor": "Earthquake Machines",
+      "Version": "1.0.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Modulation",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
