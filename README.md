@@ -18,6 +18,7 @@ update.
 | Xenportal | [eqmachine/Xenportal](https://github.com/eqmachine/Xenportal) | `11c6219` | 2026-08-13 |
 | EarthquakeDevice | [eqmachine/EarthquakeDevice](https://github.com/eqmachine/EarthquakeDevice) | `e9649ea` | 2026-08-13 |
 | Zone | [eqmachine/Zone](https://github.com/eqmachine/Zone) | `ba28bf8` | 2026-08-14 |
+| Facies | [eqmachine/Facies](https://github.com/eqmachine/Facies) | `14d425f` | 2026-08-19 |
 
 ## Installing on a new machine
 
