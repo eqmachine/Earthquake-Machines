@@ -1,0 +1,48 @@
+{
+  "Name": "Facies",
+  "Version": "0.1.0",
+  "Factory Info": {
+    "Vendor": "Earthquake Machines",
+    "URL": "www.EarthquakeMachines.com",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB4F7A636146616369",
+      "Category": "Audio Module Class",
+      "Name": "Facies",
+      "Vendor": "Earthquake Machines",
+      "Version": "0.1.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Reverb",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD4F7A636146616369",
+      "Category": "Component Controller Class",
+      "Name": "Facies",
+      "Vendor": "Earthquake Machines",
+      "Version": "0.1.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Fx",
+        "Reverb",
+      ],
+      "Class Flags": 0,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}

@@ -1,0 +1,48 @@
+{
+  "Name": "Straylight",
+  "Version": "0.1.0",
+  "Factory Info": {
+    "Vendor": "Earthquake Machines",
+    "URL": "www.EarthquakeMachines.com",
+    "E-Mail": "",
+    "Flags": {
+      "Unicode": true,
+      "Classes Discardable": false,
+      "Component Non Discardable": false,
+    },
+  },
+  "Classes": [
+    {
+      "CID": "ABCDEF019182FAEB4F7A636153746C74",
+      "Category": "Audio Module Class",
+      "Name": "Straylight",
+      "Vendor": "Earthquake Machines",
+      "Version": "0.1.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+    {
+      "CID": "ABCDEF011234ABCD4F7A636153746C74",
+      "Category": "Component Controller Class",
+      "Name": "Straylight",
+      "Vendor": "Earthquake Machines",
+      "Version": "0.1.0",
+      "SDKVersion": "VST 3.8.0",
+      "Sub Categories": [
+        "Instrument",
+        "Synth",
+      ],
+      "Class Flags": 2,
+      "Cardinality": 2147483647,
+      "Snapshots": [
+      ],
+    },
+  ],
+}
