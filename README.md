@@ -13,14 +13,17 @@ update.
 | Plugin | Source repo | Built from commit | Build date |
 |---|---|---|---|
 | AuraHelix | [eqmachine/AuraHelix](https://github.com/eqmachine/AuraHelix) | `540e12f` | 2026-08-13 |
-| FFTDistortion | [eqmachine/FFTDistortion](https://github.com/eqmachine/FFTDistortion) | `b06f52d` | 2026-08-25 |
+| FFTDistortion | [eqmachine/FFTDistortion](https://github.com/eqmachine/FFTDistortion) | `a830b15` | 2026-11-25 |
 | FallingSky | [eqmachine/FallingSky](https://github.com/eqmachine/FallingSky) | `c47c416` | 2026-08-25 |
-| Xenportal | [eqmachine/Xenportal](https://github.com/eqmachine/Xenportal) | `e789fb5` | 2026-08-25 |
+| Xenportal | [eqmachine/Xenportal](https://github.com/eqmachine/Xenportal) | `a477323` | 2026-11-21 |
 | EarthquakeDevice | [eqmachine/EarthquakeDevice](https://github.com/eqmachine/EarthquakeDevice) | `e9649ea` | 2026-08-13 |
 | Zone | [eqmachine/Zone](https://github.com/eqmachine/Zone) | `ba28bf8` | 2026-08-14 |
 | Facies | [eqmachine/Facies](https://github.com/eqmachine/Facies) | `14d425f` | 2026-08-25 |
-| Straylight | [eqmachine/Straylight](https://github.com/eqmachine/Straylight) | `280ff8c` | 2026-08-25 |
+| Straylight | [eqmachine/Straylight](https://github.com/eqmachine/Straylight) | `3ee5e3f` | 2026-11-26 |
 | Vortex | [eqmachine/Vortex](https://github.com/eqmachine/Vortex) | `0577ecc` | 2026-08-25 |
+| Halat | [eqmachine/Halat](https://github.com/eqmachine/Halat) | `5badd9d` | 2026-11-28 |
+| Monolith | [eqmachine/Monolith](https://github.com/eqmachine/Monolith) | `98b7cef` | 2026-11-26 |
+| AmpWall | [eqmachine/AmpWall](https://github.com/eqmachine/AmpWall) | `78278e1` | 2026-11-28 |
 
 ## Installing on a new machine
 
