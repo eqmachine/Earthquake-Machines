@@ -24,6 +24,7 @@ update.
 | Halat | [eqmachine/Halat](https://github.com/eqmachine/Halat) | `5badd9d` | 2026-11-28 |
 | Monolith | [eqmachine/Monolith](https://github.com/eqmachine/Monolith) | `98b7cef` | 2026-11-26 |
 | AmpWall | [eqmachine/AmpWall](https://github.com/eqmachine/AmpWall) | `78278e1` | 2026-11-28 |
+| Bandolier | [eqmachine/Bandolier](https://github.com/eqmachine/Bandolier) | `ceda26b` | 2026-12-08 |
 
 ## Installing on a new machine
 
