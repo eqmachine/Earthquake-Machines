@@ -13,7 +13,7 @@ update.
 | Plugin | Source repo | Built from commit | Build date |
 |---|---|---|---|
 | AuraHelix | [eqmachine/AuraHelix](https://github.com/eqmachine/AuraHelix) | `cc34b05` | 2026-11-29 |
-| FFTDistortion | [eqmachine/FFTDistortion](https://github.com/eqmachine/FFTDistortion) | `8ec73f1` | 2026-12-22 |
+| FFTDistortion | [eqmachine/FFTDistortion](https://github.com/eqmachine/FFTDistortion) | `a233b45` | 2026-12-23 |
 | FallingSky | [eqmachine/FallingSky](https://github.com/eqmachine/FallingSky) | `c47c416` | 2026-08-25 |
 | Xenportal | [eqmachine/Xenportal](https://github.com/eqmachine/Xenportal) | `a477323` | 2026-11-21 |
 | EarthquakeDevice | [eqmachine/EarthquakeDevice](https://github.com/eqmachine/EarthquakeDevice) | `e9649ea` | 2026-08-13 |
