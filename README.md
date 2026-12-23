@@ -25,6 +25,7 @@ update.
 | Monolith | [eqmachine/Monolith](https://github.com/eqmachine/Monolith) | `98b7cef` | 2026-11-26 |
 | AmpWall | [eqmachine/AmpWall](https://github.com/eqmachine/AmpWall) | `78278e1` | 2026-11-28 |
 | Bandolier | [eqmachine/Bandolier](https://github.com/eqmachine/Bandolier) | `ceda26b` | 2026-12-08 |
+| Obruk | [eqmachine/Obruk](https://github.com/eqmachine/Obruk) | `f1eb8c9` | 2026-12-24 |
 
 ## Installing on a new machine
 
