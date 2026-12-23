@@ -20,7 +20,7 @@ update.
 | Zone | [eqmachine/Zone](https://github.com/eqmachine/Zone) | `ba28bf8` | 2026-08-14 |
 | Facies | [eqmachine/Facies](https://github.com/eqmachine/Facies) | `041ceb3` | 2026-11-29 |
 | Straylight | [eqmachine/Straylight](https://github.com/eqmachine/Straylight) | `3ee5e3f` | 2026-11-26 |
-| Vortex | [eqmachine/Vortex](https://github.com/eqmachine/Vortex) | `08cdc3b` | 2026-11-29 |
+| Vortex | [eqmachine/Vortex](https://github.com/eqmachine/Vortex) | `c3cae61` | 2026-12-23 |
 | Halat | [eqmachine/Halat](https://github.com/eqmachine/Halat) | `5badd9d` | 2026-11-28 |
 | Monolith | [eqmachine/Monolith](https://github.com/eqmachine/Monolith) | `98b7cef` | 2026-11-26 |
 | AmpWall | [eqmachine/AmpWall](https://github.com/eqmachine/AmpWall) | `78278e1` | 2026-11-28 |
