@@ -26,6 +26,7 @@ update.
 | AmpWall | [eqmachine/AmpWall](https://github.com/eqmachine/AmpWall) | `78278e1` | 2026-11-28 |
 | Bandolier | [eqmachine/Bandolier](https://github.com/eqmachine/Bandolier) | `064eac0` | 2026-12-08 |
 | Obruk | [eqmachine/Obruk](https://github.com/eqmachine/Obruk) | `f1eb8c9` | 2026-12-24 |
+| Rift | [eqmachine/Rift](https://github.com/eqmachine/Rift) | `0ac59ca` | 2026-12-24 |
 
 ## Installing on a new machine
 
