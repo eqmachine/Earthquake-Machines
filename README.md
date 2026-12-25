@@ -27,6 +27,7 @@ update.
 | Bandolier | [eqmachine/Bandolier](https://github.com/eqmachine/Bandolier) | `064eac0` | 2026-12-08 |
 | Obruk | [eqmachine/Obruk](https://github.com/eqmachine/Obruk) | `f1eb8c9` | 2026-12-24 |
 | Rift | [eqmachine/Rift](https://github.com/eqmachine/Rift) | `0ac59ca` | 2026-12-24 |
+| Unease | [eqmachine/Unease](https://github.com/eqmachine/Unease) | `5cdb4ab` | 2026-12-25 |
 
 ## Installing on a new machine
 
